@@ -68,5 +68,5 @@ or client.
 
 ## Author
 
-**Joe Fonmedig** — Cloud Security & GRC Engineer, Johannesburg
-[LinkedIn](<your-linkedin-url>)
+**Joseph Fonmedig** — Cloud Security & GRC Engineer, Johannesburg
+[LinkedIn](https://www.linkedin.com/in/josephfonmedig)
